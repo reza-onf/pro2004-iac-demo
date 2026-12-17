@@ -1,4 +1,4 @@
-name: Create Azure Resource Group
+name: Manage Resource Group Demo
 
 on:
   workflow_dispatch:
@@ -21,7 +21,7 @@ env:
   TF_VAR_subscription_id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
 
 jobs:
-  create:
+  manage:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     defaults:
