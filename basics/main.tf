@@ -21,7 +21,7 @@ resource "azurerm_resource_group" "shop" {
   name     = "rg-pro2004-iac"
   location = "westeurope"
   tags = {
-    environment = "development"
+    environment = "testing"
   }
 }
 
